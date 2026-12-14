@@ -1,0 +1,106 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background: #151e36;
+  text-align: center;
+  border-bottom: 1px solid #293754;
+}
+
+header h2 {
+  color: #8798ff;
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+header span {
+  color: #aab5d0;
+  font-size: 13px;
+}
+
+main {
+  max-width: 750px;
+  margin: auto;
+  padding: 20px;
+}
+
+.welcome {
+  text-align: center;
+  padding: 30px 5px;
+}
+
+.welcome h1 {
+  color: #9baaff;
+  font-size: 30px;
+}
+
+.welcome p {
+  color: #aab5d0;
+}
+
+#chat {
+  min-height: 45vh;
+  padding-bottom: 20px;
+}
+
+.bot, .user {
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.bot {
+  background: #192744;
+}
+
+.user {
+  background: #354b91;
+  text-align: right;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  position: sticky;
+  bottom: 8px;
+  background: #0b1020;
+  padding: 8px 0;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #344260;
+  border-radius: 12px;
+  background: #17233d;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 20px;
+  background: #6578ed;
+  color: white;
+  font-weight: bold;
+}
+
+#status {
+  color: #aab5d0;
+  font-size: 13px;
+}
